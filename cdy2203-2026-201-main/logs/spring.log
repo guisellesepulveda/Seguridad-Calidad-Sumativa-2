@@ -1,0 +1,76 @@
+2026-05-10T19:49:50.223-04:00  INFO 2300 --- [seguridadcalidad] [main] c.d.s.InvoiceControllerTests             : Starting InvoiceControllerTests using Java 21.0.6 with PID 2300 (started by guiselle in /Users/guiselle/Desktop/Seguridad-Calidad-Sumativa 2/cdy2203-2026-201-main)
+2026-05-10T19:49:50.228-04:00  INFO 2300 --- [seguridadcalidad] [main] c.d.s.InvoiceControllerTests             : No active profile set, falling back to 1 default profile: "default"
+2026-05-10T19:49:53.181-04:00  INFO 2300 --- [seguridadcalidad] [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name users
+2026-05-10T19:49:54.680-04:00  INFO 2300 --- [seguridadcalidad] [main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-05-10T19:49:54.681-04:00  INFO 2300 --- [seguridadcalidad] [main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-05-10T19:49:54.683-04:00  INFO 2300 --- [seguridadcalidad] [main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 2 ms
+2026-05-10T19:49:54.744-04:00  INFO 2300 --- [seguridadcalidad] [main] c.d.s.InvoiceControllerTests             : Started InvoiceControllerTests in 5.039 seconds (process running for 7.066)
+2026-05-10T19:49:55.866-04:00 ERROR 2300 --- [seguridadcalidad] [main] c.duoc.seguridadcalidad.BackendService   : Backend deletePet failed status=null body=null
+2026-05-10T19:49:55.872-04:00 ERROR 2300 --- [seguridadcalidad] [main] c.duoc.seguridadcalidad.BackendService   : Backend updatePet failed status=null body=null
+2026-05-10T19:49:55.877-04:00 ERROR 2300 --- [seguridadcalidad] [main] c.duoc.seguridadcalidad.BackendService   : Backend getPets failed status=null body=null
+2026-05-10T19:49:55.889-04:00 ERROR 2300 --- [seguridadcalidad] [main] c.duoc.seguridadcalidad.BackendService   : Backend createAppointment failed status=null body=null
+2026-05-10T19:49:55.909-04:00 ERROR 2300 --- [seguridadcalidad] [main] c.duoc.seguridadcalidad.BackendService   : Backend createPatient failed status=null body=null
+2026-05-10T19:49:55.913-04:00 ERROR 2300 --- [seguridadcalidad] [main] c.duoc.seguridadcalidad.BackendService   : Backend getAvailablePets failed status=null body=null
+2026-05-10T19:49:55.918-04:00 ERROR 2300 --- [seguridadcalidad] [main] c.duoc.seguridadcalidad.BackendService   : Backend getAppointments failed status=null body=null
+2026-05-10T19:49:55.921-04:00 ERROR 2300 --- [seguridadcalidad] [main] c.duoc.seguridadcalidad.BackendService   : Backend getInvoices failed status=null body=null
+2026-05-10T19:49:55.926-04:00 ERROR 2300 --- [seguridadcalidad] [main] c.duoc.seguridadcalidad.BackendService   : Backend createPet failed status=null body=null
+2026-05-10T19:49:55.930-04:00 ERROR 2300 --- [seguridadcalidad] [main] c.duoc.seguridadcalidad.BackendService   : Backend getInvoiceById failed status=null body=null
+2026-05-10T19:49:55.940-04:00 ERROR 2300 --- [seguridadcalidad] [main] c.duoc.seguridadcalidad.BackendService   : Backend getPatients failed status=null body=null
+2026-05-10T19:49:55.950-04:00 ERROR 2300 --- [seguridadcalidad] [main] c.duoc.seguridadcalidad.BackendService   : Backend searchPets failed status=null body=null
+2026-05-10T19:49:55.961-04:00 ERROR 2300 --- [seguridadcalidad] [main] c.duoc.seguridadcalidad.BackendService   : Backend login failed status=401 UNAUTHORIZED body=Unauthorized
+2026-05-10T19:49:55.979-04:00  INFO 2300 --- [seguridadcalidad] [main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.duoc.seguridadcalidad.PatientRestControllerTest]: PatientRestControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-05-10T19:49:56.000-04:00  INFO 2300 --- [seguridadcalidad] [main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.duoc.seguridadcalidad.SeguridadcalidadApplication for test class com.duoc.seguridadcalidad.PatientRestControllerTest
+2026-05-10T19:49:56.522-04:00  INFO 2300 --- [seguridadcalidad] [main] c.d.s.PatientRestControllerTest          : Starting PatientRestControllerTest using Java 21.0.6 with PID 2300 (started by guiselle in /Users/guiselle/Desktop/Seguridad-Calidad-Sumativa 2/cdy2203-2026-201-main)
+2026-05-10T19:49:56.522-04:00  INFO 2300 --- [seguridadcalidad] [main] c.d.s.PatientRestControllerTest          : No active profile set, falling back to 1 default profile: "default"
+2026-05-10T19:49:56.792-04:00  WARN 2300 --- [seguridadcalidad] [main] .s.a.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 19843e97-bd05-4892-a0be-9df8f757d510
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-05-10T19:49:56.805-04:00  INFO 2300 --- [seguridadcalidad] [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-05-10T19:49:56.857-04:00  INFO 2300 --- [seguridadcalidad] [main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-05-10T19:49:56.857-04:00  INFO 2300 --- [seguridadcalidad] [main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-05-10T19:49:56.858-04:00  INFO 2300 --- [seguridadcalidad] [main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-05-10T19:49:56.877-04:00  INFO 2300 --- [seguridadcalidad] [main] c.d.s.PatientRestControllerTest          : Started PatientRestControllerTest in 0.392 seconds (process running for 9.2)
+2026-05-10T19:49:56.893-04:00  WARN 2300 --- [seguridadcalidad] [main] c.d.s.PatientRestController              : GET /api/patients missing authentication token
+2026-05-10T19:49:56.982-04:00  WARN 2300 --- [seguridadcalidad] [main] c.d.s.PatientRestController              : POST /api/patients missing authentication token
+2026-05-10T19:49:56.993-04:00  INFO 2300 --- [seguridadcalidad] [main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.duoc.seguridadcalidad.AppointmentRestControllerTest]: AppointmentRestControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-05-10T19:49:57.004-04:00  INFO 2300 --- [seguridadcalidad] [main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.duoc.seguridadcalidad.SeguridadcalidadApplication for test class com.duoc.seguridadcalidad.AppointmentRestControllerTest
+2026-05-10T19:49:57.037-04:00  INFO 2300 --- [seguridadcalidad] [main] c.d.s.AppointmentRestControllerTest      : Starting AppointmentRestControllerTest using Java 21.0.6 with PID 2300 (started by guiselle in /Users/guiselle/Desktop/Seguridad-Calidad-Sumativa 2/cdy2203-2026-201-main)
+2026-05-10T19:49:57.037-04:00  INFO 2300 --- [seguridadcalidad] [main] c.d.s.AppointmentRestControllerTest      : No active profile set, falling back to 1 default profile: "default"
+2026-05-10T19:49:57.200-04:00  WARN 2300 --- [seguridadcalidad] [main] .s.a.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: f10422bf-b04a-46ca-9ce0-1e66cbdeb754
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-05-10T19:49:57.208-04:00  INFO 2300 --- [seguridadcalidad] [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-05-10T19:49:57.244-04:00  INFO 2300 --- [seguridadcalidad] [main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-05-10T19:49:57.244-04:00  INFO 2300 --- [seguridadcalidad] [main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-05-10T19:49:57.245-04:00  INFO 2300 --- [seguridadcalidad] [main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-05-10T19:49:57.253-04:00  INFO 2300 --- [seguridadcalidad] [main] c.d.s.AppointmentRestControllerTest      : Started AppointmentRestControllerTest in 0.244 seconds (process running for 9.575)
+2026-05-10T19:49:57.287-04:00  WARN 2300 --- [seguridadcalidad] [main] c.d.s.AppointmentRestController          : GET /api/appointments missing authentication token
+2026-05-10T19:49:57.298-04:00  WARN 2300 --- [seguridadcalidad] [main] c.d.s.AppointmentRestController          : POST /api/appointments missing authentication token
+2026-05-10T19:49:57.309-04:00  INFO 2300 --- [seguridadcalidad] [main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.duoc.seguridadcalidad.AuthControllerTest]: AuthControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-05-10T19:49:57.317-04:00  INFO 2300 --- [seguridadcalidad] [main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.duoc.seguridadcalidad.SeguridadcalidadApplication for test class com.duoc.seguridadcalidad.AuthControllerTest
+2026-05-10T19:49:57.344-04:00  INFO 2300 --- [seguridadcalidad] [main] c.d.seguridadcalidad.AuthControllerTest  : Starting AuthControllerTest using Java 21.0.6 with PID 2300 (started by guiselle in /Users/guiselle/Desktop/Seguridad-Calidad-Sumativa 2/cdy2203-2026-201-main)
+2026-05-10T19:49:57.344-04:00  INFO 2300 --- [seguridadcalidad] [main] c.d.seguridadcalidad.AuthControllerTest  : No active profile set, falling back to 1 default profile: "default"
+2026-05-10T19:49:57.508-04:00  WARN 2300 --- [seguridadcalidad] [main] .s.a.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 22d09853-539e-4236-8e3a-84a003683935
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-05-10T19:49:57.516-04:00  INFO 2300 --- [seguridadcalidad] [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-05-10T19:49:57.552-04:00  INFO 2300 --- [seguridadcalidad] [main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-05-10T19:49:57.553-04:00  INFO 2300 --- [seguridadcalidad] [main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-05-10T19:49:57.554-04:00  INFO 2300 --- [seguridadcalidad] [main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-05-10T19:49:57.561-04:00  INFO 2300 --- [seguridadcalidad] [main] c.d.seguridadcalidad.AuthControllerTest  : Started AuthControllerTest in 0.24 seconds (process running for 9.884)
+2026-05-10T19:49:57.684-04:00 ERROR 2300 --- [seguridadcalidad] [main] c.duoc.seguridadcalidad.AuthController   : Error de conexión con el backend: Backend is down
+2026-05-10T19:49:57.717-04:00  INFO 2300 --- [seguridadcalidad] [main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.duoc.seguridadcalidad.SeguridadcalidadApplicationTests]: SeguridadcalidadApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-05-10T19:49:57.718-04:00  INFO 2300 --- [seguridadcalidad] [main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.duoc.seguridadcalidad.SeguridadcalidadApplication for test class com.duoc.seguridadcalidad.SeguridadcalidadApplicationTests
+2026-05-10T19:49:57.741-04:00  INFO 2300 --- [seguridadcalidad] [main] c.d.s.SeguridadcalidadApplicationTests   : Starting SeguridadcalidadApplicationTests using Java 21.0.6 with PID 2300 (started by guiselle in /Users/guiselle/Desktop/Seguridad-Calidad-Sumativa 2/cdy2203-2026-201-main)
+2026-05-10T19:49:57.741-04:00  INFO 2300 --- [seguridadcalidad] [main] c.d.s.SeguridadcalidadApplicationTests   : No active profile set, falling back to 1 default profile: "default"
+2026-05-10T19:49:58.010-04:00  INFO 2300 --- [seguridadcalidad] [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name users
+2026-05-10T19:49:58.104-04:00  INFO 2300 --- [seguridadcalidad] [main] c.d.s.SeguridadcalidadApplicationTests   : Started SeguridadcalidadApplicationTests in 0.383 seconds (process running for 10.427)

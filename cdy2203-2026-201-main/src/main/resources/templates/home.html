@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Home - Seguridad y Calidad</title>
+    <link rel="stylesheet" th:href="@{/style.css}">
+</head>
+<body>
+    <div class="page-container home-page">
+        <div class="home-header">
+            <h1>Bienvenido</h1>
+            <p th:text="${name}"></p>
+        </div>
+        
+        <div class="home-actions">
+            <!-- Botones controlados por JavaScript -->
+            <a id="btnLogin" th:href="@{/login}" class="btn btn-primary hidden-by-default">Iniciar Sesión</a>
+            
+            <a id="btnPatients" th:href="@{/patients}" class="btn btn-primary hidden-by-default">Ver Pacientes</a>
+            <a id="btnAppointments" th:href="@{/appointments}" class="btn btn-primary hidden-by-default">Ver Citas</a>
+            <a id="btnPets" th:href="@{/pets}" class="btn btn-primary hidden-by-default">Ver Mascotas</a>
+            <a id="btnInvoices" th:href="@{/billing}" class="btn btn-primary hidden-by-default">Ver Facturas</a>
+            <button id="btnLogout" class="btn btn-secondary hidden-by-default">Cerrar Sesión</button>
+        </div>
+    </div>
+
+    <script src="/auth.js"></script>
+    <script src="/home-init.js"></script>
+</body>
+</html>

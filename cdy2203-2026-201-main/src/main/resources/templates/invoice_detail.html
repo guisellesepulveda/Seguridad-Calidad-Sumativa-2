@@ -1,0 +1,80 @@
+<!DOCTYPE HTML>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Comprobante de Factura</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <link rel="stylesheet" type="text/css" href="/style.css" />
+</head>
+<body>
+<div class="page-container invoice-detail-page">
+    <div class="invoice-detail-actions no-print">
+        <a class="btn btn-secondary" href="/billing">Volver a facturas</a>
+        <button id="printBtn" class="btn btn-primary" type="button">Imprimir comprobante</button>
+    </div>
+
+    <section class="invoice-receipt" id="invoiceReceipt">
+        <div class="receipt-header">
+            <div>
+                <h1>Comprobante de Factura</h1>
+                <p>Clinica Veterinaria DUOC UC</p>
+            </div>
+            <div class="receipt-badge">
+                <span id="invoiceNumber">Factura #</span>
+            </div>
+        </div>
+
+        <div class="receipt-grid">
+            <div>
+                <h2>Datos de la factura</h2>
+                <p><strong>Fecha emisión:</strong> <span id="detailIssueDate">-</span></p>
+                <p><strong>Visita:</strong> <span id="detailAppointment">-</span></p>
+            </div>
+            <div>
+                <h2>Paciente</h2>
+                <p><strong>Nombre:</strong> <span id="detailPatientName">-</span></p>
+                <p><strong>Dueño:</strong> <span id="detailPatientOwner">-</span></p>
+                <p><strong>Especie/Raza:</strong> <span id="detailPatientSpecies">-</span></p>
+            </div>
+            <div>
+                <h2>Visita</h2>
+                <p><strong>Fecha:</strong> <span id="detailVisitDate">-</span></p>
+                <p><strong>Hora:</strong> <span id="detailVisitTime">-</span></p>
+                <p><strong>Motivo:</strong> <span id="detailVisitReason">-</span></p>
+                <p><strong>Veterinario:</strong> <span id="detailVeterinarian">-</span></p>
+            </div>
+        </div>
+
+        <div class="table-wrapper">
+            <table class="patients-table">
+                <thead>
+                <tr>
+                    <th>Tipo</th>
+                    <th>Descripción</th>
+                    <th>Cantidad</th>
+                    <th>Precio unitario</th>
+                    <th>Total línea</th>
+                </tr>
+                </thead>
+                <tbody id="detailItemsBody">
+                <tr><td colspan="5">Cargando detalle...</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="receipt-totals">
+            <div><strong>Subtotal:</strong> <span id="detailSubtotal">-</span></div>
+            <div><strong>IVA:</strong> <span id="detailVatAmount">-</span></div>
+            <div><strong>Total:</strong> <span id="detailTotal">-</span></div>
+        </div>
+
+        <div class="receipt-notes">
+            <h2>Observaciones</h2>
+            <p id="detailNotes">Sin observaciones.</p>
+        </div>
+    </section>
+</div>
+
+<script src="/auth.js"></script>
+<script src="/invoice-detail.js"></script>
+</body>
+</html>
